@@ -1,4 +1,4 @@
-## Entry #1 Account SetuP
+## Entry #1 Account Setup
 
 ### Objective
 
