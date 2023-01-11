@@ -15,7 +15,7 @@ The actual time needed: 2 Hours
 1. Request to join the course via issues.
 2. Create a Student wiki page and get started in this journal entry.
 3. Download [Docker Desktop](https://www.docker.com/products/docker-desktop/) on person computer. 
-4. Create an instance of [RStudio](https://posit.co/download/rstudio-desktop/#download) on Docker by running a Docker project. 
+4. Create an instance of [RStudio](https://posit.co/download/rstudio-desktop/#download) on Docker by running a Docker project/ creating a new image of Docker. 
 4. Open the RStudio instance on the Web browser of choice. Docker setup is completed and can now run R code there.
 
 ### References
