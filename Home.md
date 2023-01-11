@@ -2,7 +2,7 @@
 Anna L.
 
 # Journals 
-- Entry #1 [Account Setup](https://github.com/bcb420-2023/Anna_Lai.wiki.git)
+- Entry #1 [Account Setup](https://github.com/bcb420-2023/Anna_Lai/wiki/Entry-%231-Account-Set-UP)
 - Entry #2 Annotation Sources
 - Entry #3 G:Profiler
 - Entry #4 GSEA
