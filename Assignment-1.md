@@ -2,7 +2,7 @@
 
 ### Objective
 
-The objective of this entry is to clean and normalize the selected data for further investigation. THe GitHub folder can be found [here](https://github.com/bcb420-2023/Anna_Lai/tree/main/Assignment1). 
+The objective of this entry is to clean and normalize the selected data for further investigation. THe GitHub folder can be found [here](https://github.com/bcb420-2023/Anna_Lai/tree/main/Assignment1). The rendered R notebook can be found [here](https://htmlpreview.github.io/?https://github.com/bcb420-2023/Anna_Lai/blob/main/Assignment1/Assignment1.html) 
 
 Start: February 09, 2023 ;
 End: February 14, 2023
