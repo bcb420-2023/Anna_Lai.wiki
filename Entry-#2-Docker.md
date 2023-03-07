@@ -1,7 +1,7 @@
 # Entry #2 Docker
 
 ## Objective
-The objective of this entry is to set up a workflow for running an RNotebook on the Docker container. 
+The objective of this entry is to set up a workflow for running an RNotebook on the Docker container. The repo can be found [here](https://github.com/bcb420-2023/Anna_Lai/tree/main/Docker%20set%20up). 
 
 Start: January 20, 2023; End: March 07, 2023
 
