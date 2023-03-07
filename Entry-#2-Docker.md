@@ -11,7 +11,7 @@ Time estimated: 5 Hours; The actual time needed: 3.5 Hours
 - Launch the Docker image from last time. Add the two libraries to the docker image based on [bcb420-base-image](https://hub.docker.com/r/risserlin/bcb420-base-image)
 . [DESeq2](https://bioconductor.org/packages/release/bioc/html/DESeq2.html) and 
 [pheatmap](https://cran.r-project.org/web/packages/pheatmap/pheatmap.pdf).
-- `docker pull risserlin/bcb420-base-image`
+- `docker pull risserlin/bcb420-base-image`. The image is `4.95` GB. 
 - Create a simple RNotebook in the Docker container built from the image. 
 - Push the docker file and the RNotebook on GitHub. 
 
