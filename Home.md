@@ -5,7 +5,7 @@ Anna L.
 - Entry #1 [Account Setup](https://github.com/bcb420-2023/Anna_Lai/wiki/Entry-%231-Account-Setup)
 - Entry #2 [Docker](https://github.com/bcb420-2023/Anna_Lai/wiki/Entry-%232-Docker)
 - Entry #3 [Annotation Source COSMIC](https://github.com/bcb420-2023/Anna_Lai/wiki/Entry-%233-Annotation-Sources-(COSMIC))
-- Entry #4 G: Profiler
+- Entry #4 [G: Profiler](https://github.com/bcb420-2023/Anna_Lai/wiki/Entry-%234-G:Profiler)
 - Entry #5 GSEA
 
 # Assignments
