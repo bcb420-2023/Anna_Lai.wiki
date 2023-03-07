@@ -8,7 +8,7 @@ Start: January 20, 2023 ; End: January 24, 2023
 Time estimated: 5 Hours ; The actual time needed: ? Hours
 
 ## Steps
-- Launch the Docker image from last time. Add the two libraries to the docker image based on [bcb420-base-image](https://hub.docker.com/repository/docker/risserlin/bcb420-base-image)
+- Launch the Docker image from last time. Add the two libraries to the docker image based on [bcb420-base-image](https://hub.docker.com/r/risserlin/bcb420-base-image)
 . [DESeq2](https://bioconductor.org/packages/release/bioc/html/DESeq2.html) and 
 [pheatmap](https://cran.r-project.org/web/packages/pheatmap/pheatmap.pdf).
 - Create a simple RNotebook in the Docker image. 
