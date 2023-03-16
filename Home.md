@@ -6,7 +6,7 @@ Anna L.
 - Entry #2 [Docker](https://github.com/bcb420-2023/Anna_Lai/wiki/Entry-%232-Docker)
 - Entry #3 [Annotation Source COSMIC](https://github.com/bcb420-2023/Anna_Lai/wiki/Entry-%233-Annotation-Sources-(COSMIC))
 - Entry #4 [G: Profiler](https://github.com/bcb420-2023/Anna_Lai/wiki/Entry-%234-G:Profiler)
-- Entry #5 GSEA
+- Entry #5 [GSEA](https://github.com/bcb420-2023/Anna_Lai/wiki/Entry-%235-GSEA)
 
 # Assignments
 Dataset: [GSE153873](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153873)
